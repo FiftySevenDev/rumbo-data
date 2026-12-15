@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "cities": {
+    "medellin": {
+      "version": "medellin-20250203-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/medellin-20250203-r5/medellin-20250203-r5.zip",
+      "sha256": "affd09d9f650d60dfb5f81ab8009bbcd7c04f882b3e75c89e72fcc64bc5e8dcf",
+      "sizeBytes": 202348,
+      "source": "Metro de Medellín — Datos Abiertos (GTFS-2025)"
+    }
+  }
+}
