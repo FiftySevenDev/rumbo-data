@@ -16,12 +16,12 @@
       "source": "Metro Cali S.A. — Datos abiertos (GTFS, CC BY 4.0)"
     },
     "bogota": {
-      "version": "1-20260101-20261221-r5",
-      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/bogota-20261221-r5/bogota-20261221-r5.zip",
-      "sha256": "b21b19d4fa05a29cc2b8a08a7959a8ecee90fe2cbe4bbc6c1714338554a404c4",
-      "sizeBytes": 1985727,
+      "version": "1-20260101-20261222-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/bogota-20261222-r5/bogota-20261222-r5.zip",
+      "sha256": "b712570d2304a970f375c890a75c3e9f588269e03a220a7ab84348b8998fb0c2",
+      "sizeBytes": 1984607,
       "source": "TransMilenio S.A. — GTFS oficial (gtfs.transmilenio.gov.co)",
-      "fingerprint": "routes.txt=33617aee stops.txt=bb158239 trips.txt=7dcd4f71 name_fixes.csv=16adf4d1"
+      "fingerprint": "routes.txt=c4568f45 stops.txt=1995275b trips.txt=9f3a9aae name_fixes.csv=16adf4d1"
     }
   }
 }
