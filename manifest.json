@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "cities": {
+    "medellin": {
+      "version": "medellin-20250203-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/medellin-20250203-r5/medellin-20250203-r5.zip",
+      "sha256": "affd09d9f650d60dfb5f81ab8009bbcd7c04f882b3e75c89e72fcc64bc5e8dcf",
+      "sizeBytes": 202348,
+      "source": "Metro de Medellín — Datos Abiertos (GTFS-2025)"
+    },
+    "cali": {
+      "version": "cali-20260916-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/cali-20260916-r5/cali-20260916-r5.zip",
+      "sha256": "18052ca34a6d163941170a53d84a34f161e40d481d6879c85c5cf02a17c58932",
+      "sizeBytes": 353955,
+      "source": "Metro Cali S.A. — Datos abiertos (GTFS, CC BY 4.0)"
+    },
+    "bogota": {
+      "version": "1-20260101-20261221-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/bogota-20261221-r5/bogota-20261221-r5.zip",
+      "sha256": "b21b19d4fa05a29cc2b8a08a7959a8ecee90fe2cbe4bbc6c1714338554a404c4",
+      "sizeBytes": 1985727,
+      "source": "TransMilenio S.A. — GTFS oficial (gtfs.transmilenio.gov.co)",
+      "fingerprint": "routes.txt=33617aee stops.txt=bb158239 trips.txt=7dcd4f71 name_fixes.csv=16adf4d1"
+    }
+  }
+}

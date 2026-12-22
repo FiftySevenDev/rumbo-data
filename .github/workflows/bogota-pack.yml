@@ -1,0 +1,44 @@
+# Cada lunes revisa el GTFS oficial de TransMilenio; si cambió, publica el pack de Bogotá (release + manifest.json).
+# La app lo baja en segundo plano y lo usa desde la siguiente apertura. También se corre a mano (Run workflow).
+name: Pack de Bogotá
+
+on:
+  schedule:
+    - cron: "0 11 * * 1" # lunes 6:00 en Bogotá
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: bogota-pack
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      # Los generadores están en el repositorio privado rumbo-data-tools; la clave solo puede leerlo.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: FiftySevenDev/rumbo-data-tools
+          ssh-key: ${{ secrets.TOOLS_DEPLOY_KEY }}
+          path: .tools
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - id: build
+        run: python3 .tools/tools/build_bogota_pack.py out
+      # Primero el release y después el manifest: la app nunca ve una URL que todavía no existe.
+      - if: steps.build.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.build.outputs.tag }}
+        run: |
+          gh release create "$TAG" "out/$TAG.zip" --title "$TAG" --notes "Datos de Bogotá generados del GTFS oficial de TransMilenio."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "bogota: $TAG"
+          git push
