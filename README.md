@@ -1,11 +1,51 @@
 # rumbo-data
 
-Transit schedule packs downloaded by the Rumbo app. `manifest.json` lists the current pack of each city; the packs are in
+Horarios de transporte público que descarga la app [Rumbo](https://get-rumbo.com.co), hechos a partir de los datos abiertos
+de cada ciudad. `manifest.json` dice cuál es el archivo vigente de cada una; los archivos están en
 [Releases](https://github.com/FiftySevenDev/rumbo-data/releases).
 
-Generated from official open data, reduced and reformatted by Rumbo. Rumbo is an independent app, not affiliated with these
-agencies.
+*Transit schedules for the Rumbo app, built from each agency's official open data. Sources and licences are listed below.*
 
-- **Bogotá:** TransMilenio S.A., GTFS (gtfs.transmilenio.gov.co)
-- **Medellín:** Metro de Medellín, Datos Abiertos (GTFS-2025)
-- **Cali:** Metro Cali S.A., open data (GTFS, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+## Fuentes y licencias
+
+Los datos pertenecen a las entidades que los publican. Cada ciudad conserva las condiciones de su fuente:
+
+| Ciudad | Datos | Fuente | Licencia |
+|---|---|---|---|
+| Bogotá | Rutas, paradas y horarios (GTFS) | TRANSMILENIO S.A., [gtfs.transmilenio.gov.co](https://gtfs.transmilenio.gov.co) | Publicados para descarga libre; la página no indica una licencia |
+| Bogotá | [Estaciones troncales](https://www.arcgis.com/home/item.html?id=5365d814bbdd4062a59234eea7d70db7) | TRANSMILENIO S.A., [portal de datos abiertos](https://datosabiertos-transmilenio.hub.arcgis.com) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
+| Medellín | [GTFS Metro de Medellín 2025](https://www.arcgis.com/home/item.html?id=929fbd2dbfbf493ab44935577e8fbff6) | Metro de Medellín, [portal de datos abiertos](https://datosabiertos-metrodemedellin.opendata.arcgis.com) | Publicados como datos abiertos; el conjunto no indica una licencia |
+| Cali | [GTFS Metro Cali](https://www.arcgis.com/home/item.html?id=163af9c688444778b74150cd84f64a8b) y [estaciones](https://www.arcgis.com/home/item.html?id=2ed306fa59bf492dacf50403c8092a09) | Metro Cali S.A., ArcGIS Online | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
+| Cali | Direcciones de paradas y nombres de rutas | Metro Cali S.A., ArcGIS Online | Capas públicas; no indican una licencia |
+
+En Colombia, la [Ley 1712 de 2014](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=56882) define los datos
+abiertos como los que las entidades ponen a disposición de cualquiera, de forma libre, para que terceros los reutilicen.
+
+### Citas
+
+- Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co
+- Fuente: Metro de Medellín: www.metrodemedellin.gov.co
+- Metro Cali S.A. – GTFS y Estacion de Parada. Fuente: ArcGIS Online. Fecha de consulta: diciembre de 2026.
+
+## Qué cambia Rumbo
+
+Los archivos no son los originales. Rumbo:
+
+- quita lo que la app no usa y reorganiza rutas, paradas y horarios en CSV más livianos;
+- simplifica los trazados;
+- unifica mayúsculas y corrige errores de escritura en algunos nombres.
+
+## Si quieres usar estos datos
+
+- Lo mejor es ir a la fuente oficial: allí están completos y al día.
+- Si usas estos archivos, cita a la entidad, no solo a Rumbo, y respeta las condiciones de la tabla. Este repositorio no
+  agrega una licencia propia ni da permisos que la fuente no dé.
+- Se ofrecen tal cual, sin garantía de que estén completos, exactos o vigentes.
+
+## Aviso
+
+Rumbo es una app independiente. No es oficial ni está afiliada a TRANSMILENIO S.A., el Metro de Medellín, Metro Cali S.A. ni las
+alcaldías de esas ciudades, y ninguna de ellas la respalda.
+
+Si representas a una de estas entidades y quieres corregir o retirar algo, abre un
+[issue](https://github.com/FiftySevenDev/rumbo-data/issues).
