@@ -9,10 +9,10 @@
       "source": "Metro de Medellín — Datos Abiertos (GTFS-2025)"
     },
     "cali": {
-      "version": "cali-20260916-r5",
-      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/cali-20260916-r5/cali-20260916-r5.zip",
-      "sha256": "18052ca34a6d163941170a53d84a34f161e40d481d6879c85c5cf02a17c58932",
-      "sizeBytes": 353955,
+      "version": "cali-2-20260916-r5",
+      "url": "https://github.com/FiftySevenDev/rumbo-data/releases/download/cali-2-20260916-r5/cali-2-20260916-r5.zip",
+      "sha256": "f45d353210a01c411e1f9eadaabc77dd77a1b978f7c880306c99adfb5aad530f",
+      "sizeBytes": 354736,
       "source": "Metro Cali S.A. — Datos abiertos (GTFS, CC BY 4.0)"
     },
     "bogota": {
