@@ -1,0 +1,38 @@
+# Estado de las líneas del Metro de Medellín para la app. El Metro pidió no consultarlo desde cada teléfono: solo desde un
+# punto, sin consultas a la vez y cada varios minutos. Se publica en la rama `estado` (un solo commit que se reemplaza) y
+# la app lo lee de ahí; si tiene más de una hora, la app no lo muestra.
+name: Estado de la red de Medellín
+
+on:
+  schedule:
+    - cron: "7-59/10 9-23,0-4 * * *" # cada 10 min, de 4:07 a 23:57 en Bogotá; GitHub puede atrasarlo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: estado-medellin
+
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir estado && cd estado
+          # Si el Metro no responde o cambia el formato, queda lo último bueno (aviso y no error: un correo cada 10 min no ayuda).
+          if ! curl -fsS --max-time 20 https://www.metrodemedellin.gov.co/_hcms/api/semaforos \
+            | jq -ce 'select(.ok and (.data.semaforos | length > 0) and (.data.estados | length > 0))
+                | {checkedAt: (now | floor), ok, data: {semaforos: .data.semaforos, estados: .data.estados}}' > medellin.json; then
+            echo "::warning::El Metro no entregó el estado de la red"
+            exit 0
+          fi
+          git init -q -b estado
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add medellin.json
+          git commit -q -m "estado de la red de Medellín"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" estado

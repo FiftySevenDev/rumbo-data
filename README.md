@@ -24,7 +24,10 @@ abiertos como los que las entidades ponen a disposición de cualquiera, de forma
 ### Citas
 
 - Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co
-- Fuente: Metro de Medellín: www.metrodemedellin.gov.co
+- Fuente: Empresa de Transporte Masivo del Valle de Aburrá – Metro de Medellín Ltda. Conjunto «GTFS Metro de Medellín 2025»,
+  datosabiertos-metrodemedellin.opendata.arcgis.com (versión del 3 de febrero de 2025). Datos adaptados por Rumbo, aplicación
+  no oficial del Metro de Medellín.
+- Estado de las líneas (rama `estado`): Metro de Medellín, www.metrodemedellin.gov.co, revisado cada varios minutos.
 - Metro Cali S.A. – GTFS y Estacion de Parada. Fuente: ArcGIS Online. Fecha de consulta: diciembre de 2026.
 
 ## Qué cambia Rumbo
