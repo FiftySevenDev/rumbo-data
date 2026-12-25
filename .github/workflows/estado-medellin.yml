@@ -4,9 +4,7 @@
 name: Estado de la red de Medellín
 
 on:
-  schedule:
-    - cron: "7-59/10 9-23,0-4 * * *" # cada 10 min, de 4:07 a 23:57 en Bogotá; GitHub puede atrasarlo
-  workflow_dispatch:
+  workflow_dispatch: # lo activa un reloj de Cloudflare cada 10 min, de 4:00 a 23:50 en Bogotá: el cron de GitHub corría cada 4 a 7 horas
 
 permissions:
   contents: write
