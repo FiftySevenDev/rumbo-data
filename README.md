@@ -12,7 +12,7 @@ Los datos pertenecen a las entidades que los publican. Cada ciudad conserva las 
 
 | Ciudad | Datos | Fuente | Licencia |
 |---|---|---|---|
-| Bogotá | Rutas, paradas y horarios (GTFS) | TRANSMILENIO S.A., [gtfs.transmilenio.gov.co](https://gtfs.transmilenio.gov.co) | Publicados para descarga libre; la página no indica una licencia |
+| Bogotá | Rutas, paradas y horarios (GTFS) | TRANSMILENIO S.A., [gtfs.transmilenio.gov.co](https://gtfs.transmilenio.gov.co) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), confirmada por escrito por TRANSMILENIO S.A. el 29 de diciembre de 2026 |
 | Bogotá | [Estaciones troncales](https://www.arcgis.com/home/item.html?id=5365d814bbdd4062a59234eea7d70db7) | TRANSMILENIO S.A., [portal de datos abiertos](https://datosabiertos-transmilenio.hub.arcgis.com) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
 | Medellín | [GTFS Metro de Medellín 2025](https://www.arcgis.com/home/item.html?id=929fbd2dbfbf493ab44935577e8fbff6) | Metro de Medellín, [portal de datos abiertos](https://datosabiertos-metrodemedellin.opendata.arcgis.com) | Publicados como datos abiertos; el conjunto no indica una licencia |
 | Cali | [GTFS Metro Cali](https://www.arcgis.com/home/item.html?id=163af9c688444778b74150cd84f64a8b) y [estaciones](https://www.arcgis.com/home/item.html?id=2ed306fa59bf492dacf50403c8092a09) | Metro Cali S.A., ArcGIS Online | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
@@ -23,7 +23,9 @@ abiertos como los que las entidades ponen a disposición de cualquiera, de forma
 
 ### Citas
 
-- Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co
+- Estaciones de Bogotá. Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co
+- Horario de Bogotá. Fuente: TRANSMILENIO S.A. - Portal de Datos Abiertos. Conjunto de datos «GTFS». Consultado en diciembre de 2026.
+  Disponible en: https://datosabiertos-transmilenio.hub.arcgis.com
 - Fuente: Empresa de Transporte Masivo del Valle de Aburrá – Metro de Medellín Ltda. Conjunto «GTFS Metro de Medellín 2025»,
   datosabiertos-metrodemedellin.opendata.arcgis.com (versión del 3 de febrero de 2025). Datos adaptados por Rumbo, aplicación
   no oficial del Metro de Medellín.
